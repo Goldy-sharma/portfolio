@@ -201,9 +201,3 @@ This project is licensed under the **MIT License** — feel free to use it as in
 ---
 
 <div align="center">
-
-Made with ❤️ by **Goldy Sharma**
-
-[GitHub](https://github.com/your-username) • [LinkedIn](https://linkedin.com/in/your-profile) • [Portfolio](#)
-
-</div>
